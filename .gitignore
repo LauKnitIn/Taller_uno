@@ -1,9 +1,8 @@
-# Ignorar archivos de sistema
-.DS_Store
-Thumbs.db
-
 # Ignorar logs
 *.log
 
-# Ignorar node_modules y dependencias
+# Ignorar carpeta docs
+docs/
+
+# Ignorar dependencias
 node_modules/
